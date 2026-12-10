@@ -11,6 +11,7 @@ import { resolve } from "path";
 const server = new McpServer({
   name: "mcp-grep",
   version: "1.0.0",
+}, {
   capabilities: {
     resources: {},
     tools: {},
